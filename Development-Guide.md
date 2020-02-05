@@ -9,6 +9,12 @@ We use [json_annotation](https://pub.dev/packages/json_annotation) and `json_ser
 $ flutter packages pub run build_runner build --delete-conflicting-outputs
 ```
 
+If above command fails, it would be probably due to old build tools. Try rerunning above command after running below command.
+
+```sh
+$ flutter packages pub upgrade
+```
+
 ## Writing tests & measure test coverage
 
 
